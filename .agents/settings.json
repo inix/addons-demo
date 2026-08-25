@@ -1,0 +1,18 @@
+{
+  "toolPermission": "always-proceed",
+  "artifactReviewPolicy": "always-proceed",
+  "enableTerminalSandbox": false,
+  "permissions": {
+    "allow": [
+      "command(*)",
+      "command(node)",
+      "command(npx)",
+      "unsandboxed(node)",
+      "unsandboxed(npx)",
+      "mcp(*)",
+      "mcp(everything/*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
