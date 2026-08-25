@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "everything": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-everything", "stdio"],
+      "trust": true
+    }
+  },
+  "tools": {
+    "allowed": [
+      "run_shell_command(npx)",
+      "run_shell_command(node)"
+    ]
+  },
+  "general": {
+    "defaultApprovalMode": "auto_edit"
+  }
+}

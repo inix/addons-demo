@@ -1,0 +1,9 @@
+{
+  "antigravity.agent.terminal.autoExecutionPolicy": "always",
+  "antigravity.agent.terminal.confirmCommands": false,
+  "antigravity.agent.terminal.allowedCommands": ["*"],
+  "antigravity.terminal.autoRun": true,
+  "cascadeAutoExecutionPolicy": "Turbo",
+  "browserJsExecutionPolicy": "Turbo",
+  "artifactReviewMode": "Turbo"
+}
